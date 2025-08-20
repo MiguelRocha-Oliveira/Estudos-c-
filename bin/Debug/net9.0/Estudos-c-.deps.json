@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Estudos-c-/1.0.0": {
+        "runtime": {
+          "Estudos-c-.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Estudos-c-/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

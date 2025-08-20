@@ -1,0 +1,15 @@
+C:\Users\steam\Documents\GitHub\Estudos-c-\bin\Debug\net9.0\Estudos-c-.exe
+C:\Users\steam\Documents\GitHub\Estudos-c-\bin\Debug\net9.0\Estudos-c-.deps.json
+C:\Users\steam\Documents\GitHub\Estudos-c-\bin\Debug\net9.0\Estudos-c-.runtimeconfig.json
+C:\Users\steam\Documents\GitHub\Estudos-c-\bin\Debug\net9.0\Estudos-c-.dll
+C:\Users\steam\Documents\GitHub\Estudos-c-\bin\Debug\net9.0\Estudos-c-.pdb
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.AssemblyInfoInputs.cache
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.AssemblyInfo.cs
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.csproj.CoreCompileInputs.cache
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.sourcelink.json
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.dll
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\refint\Estudos-c-.dll
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.pdb
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\Estudos-c-.genruntimeconfig.cache
+C:\Users\steam\Documents\GitHub\Estudos-c-\obj\Debug\net9.0\ref\Estudos-c-.dll
